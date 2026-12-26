@@ -1,0 +1,5 @@
+yt-dlp[default,deno]
+anthropic>=2.25,<3
+imageio-ffmpeg
+python-dotenv
+requests
